@@ -88,7 +88,7 @@ class GiphyViewModel: ObservableObject {
     @Published var downloadStatusMessage: String?
     @Published var showDownloadAlert: Bool = false
 
-    private let apiKey = "YOUR_GIPHY_API_KEY"
+    private let apiKey = "ocCUdU8AzpI2TDV0NwunJQe9O5bAAwNs"
     private var currentOffset = 0
     private let pageSize = 20
 
